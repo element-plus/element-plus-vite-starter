@@ -24,6 +24,14 @@ export default defineConfig({
     },
   },
 
+  optimizeDeps: {
+    // The resolver injects these style imports when the theming page is first opened.
+    include: [
+      'element-plus/es/components/table/style/index',
+      'element-plus/es/components/table-column/style/index',
+    ],
+  },
+
   plugins: [
     Vue(),
 
