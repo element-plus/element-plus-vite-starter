@@ -59,6 +59,13 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
+    '/theming': RouteRecordInfo<
+      '/theming',
+      '/theming',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
   }
 
   /**
@@ -99,6 +106,14 @@ declare module 'vue-router/auto-routes' {
     'src/pages/nav/4.vue': {
       routes:
         | '/nav/4'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'src/pages/theming.vue': {
+      routes:
+        | '/theming'
       views:
         | never
       pathParamNames:

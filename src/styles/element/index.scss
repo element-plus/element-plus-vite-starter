@@ -29,7 +29,8 @@ $--colors: (
 @forward 'element-plus/theme-chalk/src/common/var.scss' with (
   // do not use same name, it will override.
   $colors: $--colors,
-  $button-padding-horizontal: ('default': 50px)
+  $button-padding-horizontal: ('default': 50px),
+  $table: ('header-bg-color': var(--ep-fill-color-light), 'header-text-color': var(--ep-text-color-primary))
 );
 
 // if you want to import all

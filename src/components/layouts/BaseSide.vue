@@ -1,5 +1,6 @@
 <script lang="ts" setup>
 import {
+  Brush,
   Document,
   Menu as IconMenu,
   Location,
@@ -79,6 +80,14 @@ function handleClose(key: string, keyPath: string[]) {
       </el-icon>
       <template #title>
         Navigator Four
+      </template>
+    </el-menu-item>
+    <el-menu-item index="/theming">
+      <el-icon>
+        <Brush />
+      </el-icon>
+      <template #title>
+        Table Theming
       </template>
     </el-menu-item>
   </el-menu>
